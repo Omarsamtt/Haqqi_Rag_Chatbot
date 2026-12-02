@@ -1,0 +1,474 @@
+{
+  "summary": {
+    "llm": "Qwen/Qwen2.5-1.5B-Instruct",
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "top_k": 4,
+    "n_questions": 14,
+    "hit_at_k": 1.0,
+    "mrr": 1.0,
+    "rag_correctness": 1.0,
+    "no_rag_correctness": 0.17857142857142858,
+    "rag_avg_seconds": 11.442857142857141,
+    "no_rag_avg_seconds": 8.535714285714286
+  },
+  "rows": [
+    {
+      "question": "How many days of annual leave does a worker get after 10 years of service?",
+      "expected_sources": [
+        "07_annual_leave.txt"
+      ],
+      "retrieved": [
+        {
+          "source": "07_annual_leave.txt",
+          "score": 0.729
+        },
+        {
+          "source": "07_annual_leave.txt",
+          "score": 0.681
+        },
+        {
+          "source": "07_annual_leave.txt",
+          "score": 0.645
+        },
+        {
+          "source": "08_sick_leave.txt",
+          "score": 0.586
+        }
+      ],
+      "hit": true,
+      "rr": 1.0,
+      "rag_answer": "After 10 years of service, a worker is entitled to 30 days of paid annual leave plus an additional 7 days due to their job being considered hard, dangerous, or unhealthy. This totals 37 days of annual leave.",
+      "rag_score": 1.0,
+      "rag_seconds": 13.2,
+      "no_rag_answer": "After 10 years of service, a worker typically gets 25 days of paid annual leave in Egypt. This entitlement is regulated by the Labour Law No. 78 of 1994.",
+      "no_rag_score": 0.0,
+      "no_rag_seconds": 7.3
+    },
+    {
+      "question": "How long is maternity leave under the new Egyptian labour law?",
+      "expected_sources": [
+        "09_maternity_and_childcare.txt",
+        "01_overview_new_labour_law.txt",
+        "19_women_workers.txt"
+      ],
+      "retrieved": [
+        {
+          "source": "01_overview_new_labour_law.txt",
+          "score": 0.844
+        },
+        {
+          "source": "10_paternity_and_family_leave.txt",
+          "score": 0.715
+        },
+        {
+          "source": "01_overview_new_labour_law.txt",
+          "score": 0.673
+        },
+        {
+          "source": "01_overview_new_labour_law.txt",
+          "score": 0.668
+        }
+      ],
+      "hit": true,
+      "rr": 1.0,
+      "rag_answer": "Under the new Egyptian labour law, maternity leave has been increased from 90 days to 4 months (120 days). There is no minimum service requirement, and it can be taken up to three times during the employee's working life.",
+      "rag_score": 1.0,
+      "rag_seconds": 13.8,
+      "no_rag_answer": "Under the new Egyptian Labour Law, a woman can take up to 12 months of unpaid maternity leave after giving birth. This period allows her to recover from childbirth and bond with her newborn child without work obligations.",
+      "no_rag_score": 0.0,
+      "no_rag_seconds": 7.1
+    },
+    {
+      "question": "How many times in her career can a woman take maternity leave?",
+      "expected_sources": [
+        "09_maternity_and_childcare.txt",
+        "01_overview_new_labour_law.txt",
+        "19_women_workers.txt"
+      ],
+      "retrieved": [
+        {
+          "source": "09_maternity_and_childcare.txt",
+          "score": 0.686
+        },
+        {
+          "source": "19_women_workers.txt",
+          "score": 0.672
+        },
+        {
+          "source": "09_maternity_and_childcare.txt",
+          "score": 0.662
+        },
+        {
+          "source": "09_maternity_and_childcare.txt",
+          "score": 0.649
+        }
+      ],
+      "hit": true,
+      "rr": 1.0,
+      "rag_answer": "A woman is entitled to maternity leave up to three times during her entire working life.",
+      "rag_score": 1.0,
+      "rag_seconds": 8.1,
+      "no_rag_answer": "A woman is entitled to 90 days of paid maternity leave in Egypt. This period can be taken once during the course of her pregnancy or after childbirth. The government provides this benefit as part of its social security system.",
+      "no_rag_score": 0.0,
+      "no_rag_seconds": 7.4
+    },
+    {
+      "question": "What is the maximum length of a probation period?",
+      "expected_sources": [
+        "04_probation_period.txt"
+      ],
+      "retrieved": [
+        {
+          "source": "04_probation_period.txt",
+          "score": 0.769
+        },
+        {
+          "source": "04_probation_period.txt",
+          "score": 0.737
+        },
+        {
+          "source": "16_resignation_and_notice.txt",
+          "score": 0.459
+        },
+        {
+          "source": "15_termination_by_employer.txt",
+          "score": 0.455
+        }
+      ],
+      "hit": true,
+      "rr": 1.0,
+      "rag_answer": "The maximum length of a probation period, according to Labour Law No. 14 of 2025, is three months.",
+      "rag_score": 1.0,
+      "rag_seconds": 9.0,
+      "no_rag_answer": "The maximum length of a probationary period varies by country but typically ranges from 1 month to 2 years. In Egypt, it's usually around 3 months for new hires. This period allows both parties to assess if there's a good fit before making a permanent offer.",
+      "no_rag_score": 1.0,
+      "no_rag_seconds": 9.4
+    },
+    {
+      "question": "What notice period must I give before resigning from a permanent contract?",
+      "expected_sources": [
+        "16_resignation_and_notice.txt",
+        "25_practical_guide_and_faq.txt"
+      ],
+      "retrieved": [
+        {
+          "source": "16_resignation_and_notice.txt",
+          "score": 0.669
+        },
+        {
+          "source": "16_resignation_and_notice.txt",
+          "score": 0.648
+        },
+        {
+          "source": "16_resignation_and_notice.txt",
+          "score": 0.585
+        },
+        {
+          "source": "16_resignation_and_notice.txt",
+          "score": 0.581
+        }
+      ],
+      "hit": true,
+      "rr": 1.0,
+      "rag_answer": "According to Labour Law No. 14 of 2025, the notice period for indefinite contracts is standardised at three months, regardless of the length of service. This means that whether you have been with your company for six months or ten years, you must provide three months' notice before resigning.",
+      "rag_score": 1.0,
+      "rag_seconds": 13.9,
+      "no_rag_answer": "In Egypt, for a permanent contract, you typically need to give 15 days' written notice to your employer before resigning. This is a standard requirement unless there's a specific agreement between the parties or if the resignation is due to redundancy.",
+      "no_rag_score": 0.0,
+      "no_rag_seconds": 8.0
+    },
+    {
+      "question": "How much extra am I paid for daytime overtime hours?",
+      "expected_sources": [
+        "06_overtime_and_holiday_work.txt"
+      ],
+      "retrieved": [
+        {
+          "source": "06_overtime_and_holiday_work.txt",
+          "score": 0.68
+        },
+        {
+          "source": "06_overtime_and_holiday_work.txt",
+          "score": 0.574
+        },
+        {
+          "source": "06_overtime_and_holiday_work.txt",
+          "score": 0.478
+        },
+        {
+          "source": "05_working_hours_and_rest.txt",
+          "score": 0.474
+        }
+      ],
+      "hit": true,
+      "rr": 1.0,
+      "rag_answer": "For daytime overtime hours under Labor Law No. 14 of 2025, the worker is paid his normal hourly wage plus an increase of at least 35%.",
+      "rag_score": 1.0,
+      "rag_seconds": 9.6,
+      "no_rag_answer": "For most jobs in Egypt, you're entitled to time-and-a-half pay for any work done during the day after regular working hours. This means if your normal shift is from 8 AM to 4 PM, you'd be paid double your hourly rate for any work done between 4 PM and 8 PM on weekdays. The exact rules can vary slightly depending on the specific industry or contract terms. Always check with your employer or consult a labor lawyer for detailed information.",
+      "no_rag_score": 0.0,
+      "no_rag_seconds": 15.1
+    },
+    {
+      "question": "How much should I be paid if I work on an official public holiday?",
+      "expected_sources": [
+        "06_overtime_and_holiday_work.txt"
+      ],
+      "retrieved": [
+        {
+          "source": "06_overtime_and_holiday_work.txt",
+          "score": 0.634
+        },
+        {
+          "source": "06_overtime_and_holiday_work.txt",
+          "score": 0.552
+        },
+        {
+          "source": "06_overtime_and_holiday_work.txt",
+          "score": 0.447
+        },
+        {
+          "source": "07_annual_leave.txt",
+          "score": 0.372
+        }
+      ],
+      "hit": true,
+      "rr": 1.0,
+      "rag_answer": "If you work on an official public holiday, you will receive your regular daily wage plus double the amount, or alternatively, you can choose to take a compensatory day off.",
+      "rag_score": 1.0,
+      "rag_seconds": 9.9,
+      "no_rag_answer": "In Egypt, you should be compensated for working on a public holiday at the same rate as your regular pay. This ensures fair treatment regardless of whether it's a national or religious holiday.",
+      "no_rag_score": 0.0,
+      "no_rag_seconds": 6.2
+    },
+    {
+      "question": "What is the minimum annual periodic raise for private sector workers?",
+      "expected_sources": [
+        "13_annual_periodic_raise.txt"
+      ],
+      "retrieved": [
+        {
+          "source": "13_annual_periodic_raise.txt",
+          "score": 0.668
+        },
+        {
+          "source": "13_annual_periodic_raise.txt",
+          "score": 0.628
+        },
+        {
+          "source": "14_minimum_wage.txt",
+          "score": 0.514
+        },
+        {
+          "source": "14_minimum_wage.txt",
+          "score": 0.459
+        }
+      ],
+      "hit": true,
+      "rr": 1.0,
+      "rag_answer": "The minimum annual periodic raise for private sector workers is 3% of the insurable wage, which is generally a broader base than the basic wage. This amount is calculated annually starting from the date determined by the National Council for Wages and the company regulations, after the worker has completed one year of service.",
+      "rag_score": 1.0,
+      "rag_seconds": 14.5,
+      "no_rag_answer": "In Egypt, there isn't a specific statutory minimum annual periodic raise for private sector workers. However, many companies offer raises based on performance or seniority, which can vary widely depending on the company's policies and industry standards. It's advisable for employees to discuss their salary expectations with their employer directly.",
+      "no_rag_score": 0.0,
+      "no_rag_seconds": 9.3
+    },
+    {
+      "question": "What is the minimum monthly wage in the Egyptian private sector?",
+      "expected_sources": [
+        "14_minimum_wage.txt"
+      ],
+      "retrieved": [
+        {
+          "source": "14_minimum_wage.txt",
+          "score": 0.618
+        },
+        {
+          "source": "14_minimum_wage.txt",
+          "score": 0.562
+        },
+        {
+          "source": "01_overview_new_labour_law.txt",
+          "score": 0.488
+        },
+        {
+          "source": "12_wages_and_payment.txt",
+          "score": 0.477
+        }
+      ],
+      "hit": true,
+      "rr": 1.0,
+      "rag_answer": "The current minimum monthly wage in the Egyptian private sector, as determined by the National Council for Wages, has been raised to EGP 7,000 effective from 1 March 2025. This amount applies to both the gross wage and covers all aspects of the national council's review process, including adjustments for inflation and the cost of living.",
+      "rag_score": 1.0,
+      "rag_seconds": 16.3,
+      "no_rag_answer": "The minimum monthly wage for employees in the Egyptian private sector as of 2021 was LE 4,500 per month. This rate varies based on the employee's job classification and experience level.",
+      "no_rag_score": 0.0,
+      "no_rag_seconds": 7.1
+    },
+    {
+      "question": "My employer made me sign a resignation letter on my first day. Can he use it to fire me?",
+      "expected_sources": [
+        "03_employment_contract.txt",
+        "16_resignation_and_notice.txt",
+        "25_practical_guide_and_faq.txt",
+        "01_overview_new_labour_law.txt"
+      ],
+      "retrieved": [
+        {
+          "source": "03_employment_contract.txt",
+          "score": 0.566
+        },
+        {
+          "source": "16_resignation_and_notice.txt",
+          "score": 0.562
+        },
+        {
+          "source": "25_practical_guide_and_faq.txt",
+          "score": 0.556
+        },
+        {
+          "source": "03_employment_contract.txt",
+          "score": 0.462
+        }
+      ],
+      "hit": true,
+      "rr": 1.0,
+      "rag_answer": "No, your employer cannot use a pre-signed resignation letter to fire you. According to the Labour Law No. 14 of 2025, such letters are invalid. You have the right to withdraw your resignation within a specified period after accepting it, and this withdrawal would invalidate the resignation.",
+      "rag_score": 1.0,
+      "rag_seconds": 14.1,
+      "no_rag_answer": "No, signing a resignation letter doesn't automatically mean you're fired. It's just your formal way of leaving the job. Your employer can still terminate your employment for other reasons like poor performance or violating company policies. Make sure you understand all terms before signing anything related to your employment contract.",
+      "no_rag_score": 0.0,
+      "no_rag_seconds": 9.3
+    },
+    {
+      "question": "What is the minimum age for employing a child in Egypt?",
+      "expected_sources": [
+        "20_child_workers.txt"
+      ],
+      "retrieved": [
+        {
+          "source": "20_child_workers.txt",
+          "score": 0.614
+        },
+        {
+          "source": "01_overview_new_labour_law.txt",
+          "score": 0.596
+        },
+        {
+          "source": "10_paternity_and_family_leave.txt",
+          "score": 0.518
+        },
+        {
+          "source": "01_overview_new_labour_law.txt",
+          "score": 0.508
+        }
+      ],
+      "hit": true,
+      "rr": 1.0,
+      "rag_answer": "The minimum age for employing a child in Egypt is 15 years old.",
+      "rag_score": 1.0,
+      "rag_seconds": 8.0,
+      "no_rag_answer": "In Egypt, the minimum age for employing children as employees is 15 years old. This means no one under this age can be employed by anyone else without their consent or permission from a court order.",
+      "no_rag_score": 1.0,
+      "no_rag_seconds": 6.6
+    },
+    {
+      "question": "What nursing breaks is a breastfeeding mother entitled to at work?",
+      "expected_sources": [
+        "09_maternity_and_childcare.txt",
+        "19_women_workers.txt"
+      ],
+      "retrieved": [
+        {
+          "source": "09_maternity_and_childcare.txt",
+          "score": 0.705
+        },
+        {
+          "source": "09_maternity_and_childcare.txt",
+          "score": 0.678
+        },
+        {
+          "source": "19_women_workers.txt",
+          "score": 0.62
+        },
+        {
+          "source": "09_maternity_and_childcare.txt",
+          "score": 0.582
+        }
+      ],
+      "hit": true,
+      "rr": 1.0,
+      "rag_answer": "A breastfeeding mother is entitled to two nursing breaks per day of not less than half an hour each, totaling one hour per day. These breaks count as working time and do not reduce her wages.",
+      "rag_score": 1.0,
+      "rag_seconds": 11.4,
+      "no_rag_answer": "A breastfeeding mother is typically entitled to express milk breaks during her shift. This allows her to pump breastmilk without being interrupted by other tasks or supervisors. The exact duration can vary depending on local regulations and workplace policies.",
+      "no_rag_score": 0.0,
+      "no_rag_seconds": 6.9
+    },
+    {
+      "question": "Who is entitled to pilgrimage (Hajj) leave and how long is it?",
+      "expected_sources": [
+        "11_special_leaves_pilgrimage_exams.txt"
+      ],
+      "retrieved": [
+        {
+          "source": "11_special_leaves_pilgrimage_exams.txt",
+          "score": 0.819
+        },
+        {
+          "source": "11_special_leaves_pilgrimage_exams.txt",
+          "score": 0.695
+        },
+        {
+          "source": "07_annual_leave.txt",
+          "score": 0.445
+        },
+        {
+          "source": "07_annual_leave.txt",
+          "score": 0.419
+        }
+      ],
+      "hit": true,
+      "rr": 1.0,
+      "rag_answer": "A worker who has spent five consecutive years in the service of the employer is entitled to paid leave of one month to perform Hajj or to visit Jerusalem. This leave is granted only once during the worker's service.",
+      "rag_score": 1.0,
+      "rag_seconds": 11.4,
+      "no_rag_answer": "Pilgrims who meet the eligibility criteria can take Hajj leave from their employer. The duration of this leave varies depending on the country or region where they plan to perform Hajj. Typically, it lasts for 10 days before departure and another 10 days after return, totaling about a month. Employers usually provide this time off as part of their annual leave policy.",
+      "no_rag_score": 0.5,
+      "no_rag_seconds": 12.3
+    },
+    {
+      "question": "When did the specialised labour courts start operating?",
+      "expected_sources": [
+        "22_labour_disputes_and_courts.txt",
+        "01_overview_new_labour_law.txt"
+      ],
+      "retrieved": [
+        {
+          "source": "22_labour_disputes_and_courts.txt",
+          "score": 0.634
+        },
+        {
+          "source": "01_overview_new_labour_law.txt",
+          "score": 0.535
+        },
+        {
+          "source": "22_labour_disputes_and_courts.txt",
+          "score": 0.524
+        },
+        {
+          "source": "02_scope_and_definitions.txt",
+          "score": 0.453
+        }
+      ],
+      "hit": true,
+      "rr": 1.0,
+      "rag_answer": "The specialised labour courts started operating on 1 October 2025.",
+      "rag_score": 1.0,
+      "rag_seconds": 7.0,
+      "no_rag_answer": "Specialised labour courts began operating in Egypt in 2014 as part of a broader legal reform aimed at improving labor rights protection. These courts handle cases related to employment contracts, wages, working conditions, and other labor disputes.",
+      "no_rag_score": 0.0,
+      "no_rag_seconds": 7.5
+    }
+  ]
+}

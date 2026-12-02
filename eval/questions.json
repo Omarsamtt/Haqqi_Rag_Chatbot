@@ -1,0 +1,219 @@
+[
+ {
+  "q": "How many days of annual leave does a worker get after 10 years of service?",
+  "facts": [
+   [
+    "30 days",
+    "30 working days",
+    "thirty days",
+    "30"
+   ]
+  ],
+  "sources": [
+   "07_annual_leave.txt"
+  ]
+ },
+ {
+  "q": "How long is maternity leave under the new Egyptian labour law?",
+  "facts": [
+   [
+    "4 months",
+    "four months",
+    "120 days",
+    "120"
+   ]
+  ],
+  "sources": [
+   "09_maternity_and_childcare.txt",
+   "01_overview_new_labour_law.txt",
+   "19_women_workers.txt"
+  ]
+ },
+ {
+  "q": "How many times in her career can a woman take maternity leave?",
+  "facts": [
+   [
+    "three times",
+    "3 times",
+    "three",
+    "up to 3"
+   ]
+  ],
+  "sources": [
+   "09_maternity_and_childcare.txt",
+   "01_overview_new_labour_law.txt",
+   "19_women_workers.txt"
+  ]
+ },
+ {
+  "q": "What is the maximum length of a probation period?",
+  "facts": [
+   [
+    "three months",
+    "3 months"
+   ]
+  ],
+  "sources": [
+   "04_probation_period.txt"
+  ]
+ },
+ {
+  "q": "What notice period must I give before resigning from a permanent contract?",
+  "facts": [
+   [
+    "three months",
+    "3 months"
+   ]
+  ],
+  "sources": [
+   "16_resignation_and_notice.txt",
+   "25_practical_guide_and_faq.txt"
+  ]
+ },
+ {
+  "q": "How much extra am I paid for daytime overtime hours?",
+  "facts": [
+   [
+    "35%",
+    "35 %",
+    "35 percent"
+   ]
+  ],
+  "sources": [
+   "06_overtime_and_holiday_work.txt"
+  ]
+ },
+ {
+  "q": "How much should I be paid if I work on an official public holiday?",
+  "facts": [
+   [
+    "three times",
+    "3 times",
+    "triple",
+    "3x",
+    "threefold",
+    "plus double",
+    "wage plus twice"
+   ]
+  ],
+  "sources": [
+   "06_overtime_and_holiday_work.txt"
+  ]
+ },
+ {
+  "q": "What is the minimum annual periodic raise for private sector workers?",
+  "facts": [
+   [
+    "3%",
+    "3 %",
+    "three percent",
+    "3 percent"
+   ],
+   [
+    "insurable wage",
+    "insurance wage",
+    "insurable"
+   ]
+  ],
+  "sources": [
+   "13_annual_periodic_raise.txt"
+  ]
+ },
+ {
+  "q": "What is the minimum monthly wage in the Egyptian private sector?",
+  "facts": [
+   [
+    "7,000",
+    "7000",
+    "7 000"
+   ]
+  ],
+  "sources": [
+   "14_minimum_wage.txt"
+  ]
+ },
+ {
+  "q": "My employer made me sign a resignation letter on my first day. Can he use it to fire me?",
+  "facts": [
+   [
+    "invalid",
+    "not valid",
+    "void",
+    "cannot be used",
+    "can't be used",
+    "not legally"
+   ]
+  ],
+  "sources": [
+   "03_employment_contract.txt",
+   "16_resignation_and_notice.txt",
+   "25_practical_guide_and_faq.txt",
+   "01_overview_new_labour_law.txt"
+  ]
+ },
+ {
+  "q": "What is the minimum age for employing a child in Egypt?",
+  "facts": [
+   [
+    "15",
+    "fifteen"
+   ]
+  ],
+  "sources": [
+   "20_child_workers.txt"
+  ]
+ },
+ {
+  "q": "What nursing breaks is a breastfeeding mother entitled to at work?",
+  "facts": [
+   [
+    "two",
+    "2"
+   ],
+   [
+    "half an hour",
+    "30 minutes",
+    "half-hour",
+    "one hour"
+   ]
+  ],
+  "sources": [
+   "09_maternity_and_childcare.txt",
+   "19_women_workers.txt"
+  ]
+ },
+ {
+  "q": "Who is entitled to pilgrimage (Hajj) leave and how long is it?",
+  "facts": [
+   [
+    "one month",
+    "1 month",
+    "a month"
+   ],
+   [
+    "five years",
+    "5 years",
+    "five consecutive",
+    "5 consecutive"
+   ]
+  ],
+  "sources": [
+   "11_special_leaves_pilgrimage_exams.txt"
+  ]
+ },
+ {
+  "q": "When did the specialised labour courts start operating?",
+  "facts": [
+   [
+    "1 october 2025",
+    "october 1, 2025",
+    "october 2025",
+    "1st october 2025"
+   ]
+  ],
+  "sources": [
+   "22_labour_disputes_and_courts.txt",
+   "01_overview_new_labour_law.txt"
+  ]
+ }
+]
